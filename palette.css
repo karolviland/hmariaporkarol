@@ -1,7 +1,7 @@
 
 /* Paleta H Maria: superfícies claras, contraste Obsidian. */
 :root{
- --off-white:#FBFAF6;--ivory:#F2EFE7;--nude:#E2DACB;--obsidian:#121212;
+ --off-white:#FDFCF8;--ivory:#F3F0E9;--nude:#E2DACB;--obsidian:#121212;
  --vanilla:var(--off-white);--oat:var(--ivory);--greige:var(--nude);--cherry:var(--obsidian);--noir:var(--obsidian);
  --bg:var(--off-white);--bg-2:var(--ivory);--bg-3:var(--nude);--card:var(--ivory);
  --ink:var(--obsidian);--ink-2:#45433f;--ink-3:#57544e;--muted:#57544e;--on-dark:var(--off-white);

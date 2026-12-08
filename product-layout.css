@@ -19,10 +19,19 @@
   aspect-ratio:1 / 1;background:var(--ivory);min-width:0;isolation:isolate;
 }
 .card .thumb img{
-  display:block;width:100%;height:100%;object-fit:contain;object-position:50% 50%;
-  padding:clamp(8px,4%,16px);scale:var(--product-image-scale,1);translate:var(--product-image-x,0) var(--product-image-y,0);
+  position:absolute;inset:0;display:block;width:100%;height:100%;box-sizing:border-box;
+  object-fit:contain;object-position:50% 50%;
+  padding:var(--product-image-padding,clamp(8px,4%,16px));scale:var(--product-image-scale,1);translate:var(--product-image-x,0) var(--product-image-y,0);
 }
-.card.mini .thumb img{padding:clamp(8px,4%,16px)}
+.card.mini .thumb img{padding:var(--product-image-padding,clamp(8px,4%,16px))}
+/* Fotos verticais de dezembro: reserva para a corrente, o pingente e os fechos. */
+.card[data-id="95124"],.card[data-id="43208"],.card[data-id="95148"]{
+  --product-image-scale:1;--product-image-x:0;--product-image-y:0;
+  --product-image-padding:clamp(10px,6%,20px);
+}
+/* Os dois pingentes têm muito espaço vazio na fotografia original. */
+.card[data-id="59118"]{--product-image-scale:2.2;--product-image-x:0;--product-image-y:0}
+.card[data-id="59134"]{--product-image-scale:1.65;--product-image-x:0;--product-image-y:0}
 /* Integra os fundos claros ao marfim sem filtros de saturação, brilho ou contraste. */
 .card .thumb img,.card.mini .thumb img,.ci .ph img,.res .ph img{
   mix-blend-mode:darken;filter:none;
@@ -45,6 +54,7 @@
 .card .buy:hover,.card.mini .buy:hover,#rail-desired .buy:hover,#rail-novidades .buy:hover{background:#292929;color:#fff;border-color:#292929}
 .searchbox{padding-inline:0}
 .results{padding:4px 0 12px;max-height:70dvh}
+.results:has(>.card:only-child){grid-template-columns:minmax(0,300px);justify-content:center}
 .results .product-link{display:block;height:100%}
 .results h4 a{display:block;color:inherit}
 .results a:focus-visible{outline:2px solid var(--wine);outline-offset:-2px}
