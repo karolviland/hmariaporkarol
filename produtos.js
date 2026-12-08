@@ -566,7 +566,7 @@ const PRODUTOS = [
     "vitrine": "",
     "nome": "Colar elos com corações",
     "imagem": "assets/produtos/ivory/59439.png?v=ivory-54",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68234",
@@ -1370,7 +1370,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Colar Nossa Senhora Aparecida cravejado",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71059",
@@ -2044,7 +2044,7 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 137.6,
     "imagem": "assets/produtos/catalogo-1610/61868.png?v=1610",
-    "catalogoNovo": true,
+    "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
   {
@@ -2681,7 +2681,7 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 69.6,
     "imagem": "assets/produtos/catalogo-1610/42087.png?v=1610",
-    "catalogoNovo": true,
+    "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
   {
@@ -2785,7 +2785,7 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 209.6,
     "imagem": "assets/produtos/catalogo-1610/44713.png?v=1610",
-    "catalogoNovo": true,
+    "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
   {
@@ -3333,7 +3333,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/65062.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69215",
@@ -3345,7 +3345,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69215.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61859",
@@ -3357,7 +3357,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61859.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "65039",
@@ -3369,7 +3369,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/65039.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95575",
@@ -3381,7 +3381,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95575.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59603",
@@ -3393,7 +3393,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59603.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "47236",
@@ -3405,7 +3405,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/47236.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "49066",
@@ -3417,7 +3417,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/49066.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "44701",
@@ -3429,7 +3429,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/44701.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69279",
@@ -3441,7 +3441,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69279.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59786",
@@ -3453,7 +3453,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59786.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43210",
@@ -3465,7 +3465,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43210.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69287",
@@ -3477,7 +3477,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69287.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71454",
@@ -3489,7 +3489,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71454.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68236",
@@ -3501,7 +3501,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/68236.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71043",
@@ -3513,7 +3513,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71043.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61963",
@@ -3525,7 +3525,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61963.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61069",
@@ -3537,7 +3537,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61069.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69437",
@@ -3549,7 +3549,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69437.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71464",
@@ -3561,7 +3561,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71464.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "44858",
@@ -3573,7 +3573,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/44858.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43453",
@@ -3585,7 +3585,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43453.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42116",
@@ -3597,7 +3597,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42116.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61251",
@@ -3609,7 +3609,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61251.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43273",
@@ -3621,7 +3621,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43273.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69494",
@@ -3633,7 +3633,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69494.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71152",
@@ -3645,7 +3645,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71152.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "65050",
@@ -3657,7 +3657,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/65050.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42100",
@@ -3669,7 +3669,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42100.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59188",
@@ -3681,7 +3681,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59188.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59302",
@@ -3693,7 +3693,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59302.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59843",
@@ -3705,7 +3705,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59843.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59709",
@@ -3717,7 +3717,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59709.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60084",
@@ -3729,7 +3729,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60084.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61299",
@@ -3741,7 +3741,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61299.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59429",
@@ -3753,7 +3753,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59429.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68287",
@@ -3765,7 +3765,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/68287.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42086",
@@ -3777,7 +3777,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42086.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69233",
@@ -3801,7 +3801,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60667.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69290",
@@ -3813,7 +3813,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69290.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71496",
@@ -3825,7 +3825,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71496.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59347",
@@ -3837,7 +3837,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59347.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71485",
@@ -3849,7 +3849,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71485.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95472",
@@ -3861,7 +3861,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95472.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61067",
@@ -3873,7 +3873,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61067.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71654",
@@ -3885,7 +3885,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71654.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42250",
@@ -3897,7 +3897,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42250.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59903",
@@ -3909,7 +3909,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59903.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69485",
@@ -3921,7 +3921,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69485.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71137",
@@ -3933,7 +3933,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71137.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61273",
@@ -3945,7 +3945,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61273.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59365",
@@ -3957,7 +3957,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59365.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68218",
@@ -3969,7 +3969,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/68218.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43300",
@@ -3981,7 +3981,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43300.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59462",
@@ -3993,7 +3993,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59462.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42099",
@@ -4017,7 +4017,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69255.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60250",
@@ -4029,7 +4029,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60250.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "94221",
@@ -4041,7 +4041,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/94221.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59063",
@@ -4053,7 +4053,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59063.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60047",
@@ -4065,7 +4065,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60047.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95513",
@@ -4077,7 +4077,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95513.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59355",
@@ -4089,7 +4089,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59355.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61134",
@@ -4101,7 +4101,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61134.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59971",
@@ -4113,7 +4113,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59971.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71182",
@@ -4125,7 +4125,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71182.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59816",
@@ -4137,7 +4137,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59816.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71031",
@@ -4149,7 +4149,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71031.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71209",
@@ -4161,7 +4161,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71209.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61353",
@@ -4173,7 +4173,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61353.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61309",
@@ -4185,7 +4185,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61309.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "65031",
@@ -4197,7 +4197,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/65031.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71172",
@@ -4209,7 +4209,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71172.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43589",
@@ -4221,7 +4221,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43589.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43317",
@@ -4233,7 +4233,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43317.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60608",
@@ -4245,7 +4245,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60608.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63307",
@@ -4257,7 +4257,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63307.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60340",
@@ -4269,7 +4269,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60340.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69181",
@@ -4281,7 +4281,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69181.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63042",
@@ -4293,7 +4293,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63042.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63504",
@@ -4305,7 +4305,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63504.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68204",
@@ -4317,7 +4317,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/68204.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59228",
@@ -4329,7 +4329,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59228.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43299",
@@ -4341,7 +4341,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43299.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95460",
@@ -4353,7 +4353,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95460.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "61776",
@@ -4365,7 +4365,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/61776.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43240",
@@ -4377,7 +4377,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43240.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42098",
@@ -4389,7 +4389,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42098.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69038",
@@ -4401,7 +4401,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69038.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71479",
@@ -4413,7 +4413,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71479.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71284",
@@ -4425,7 +4425,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71284.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68214",
@@ -4437,7 +4437,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/68214.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60672",
@@ -4449,7 +4449,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60672.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60618",
@@ -4461,7 +4461,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60618.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43441",
@@ -4473,7 +4473,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43441.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42174",
@@ -4485,7 +4485,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42174.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60751",
@@ -4497,7 +4497,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60751.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "44970",
@@ -4509,7 +4509,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/44970.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "44736",
@@ -4521,7 +4521,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/44736.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71487",
@@ -4533,7 +4533,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71487.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42137",
@@ -4545,7 +4545,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42137.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71069",
@@ -4557,7 +4557,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71069.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95191",
@@ -4569,7 +4569,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95191.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71201",
@@ -4581,7 +4581,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71201.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42115",
@@ -4593,7 +4593,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42115.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59441",
@@ -4605,7 +4605,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59441.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60553",
@@ -4617,7 +4617,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60553.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63108",
@@ -4629,7 +4629,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63108.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95561",
@@ -4641,7 +4641,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95561.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "44125",
@@ -4653,7 +4653,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/44125.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59336",
@@ -4677,7 +4677,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/65063.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42260",
@@ -4689,7 +4689,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42260.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71501",
@@ -4701,7 +4701,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71501.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71505",
@@ -4713,7 +4713,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71505.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71184",
@@ -4725,7 +4725,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71184.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42296",
@@ -4737,7 +4737,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42296.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71023",
@@ -4749,7 +4749,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71023.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71158",
@@ -4761,7 +4761,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71158.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69306",
@@ -4773,7 +4773,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69306.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63455",
@@ -4785,7 +4785,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63455.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "44056",
@@ -4797,7 +4797,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/44056.png?v=original-20261114",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43191",
@@ -4809,7 +4809,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43191.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42238",
@@ -4821,7 +4821,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42238.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59330",
@@ -4833,7 +4833,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59330.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "97106",
@@ -4845,7 +4845,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/97106.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60605",
@@ -4857,7 +4857,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60605.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60607",
@@ -4869,7 +4869,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60607.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "60649",
@@ -4881,7 +4881,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60649.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71164",
@@ -4893,7 +4893,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/71164.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63479",
@@ -4905,7 +4905,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63479.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "68023",
@@ -4929,7 +4929,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/68211.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59731",
@@ -4953,7 +4953,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69004.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95250",
@@ -4965,7 +4965,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95250.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59349",
@@ -4977,7 +4977,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59349.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59473",
@@ -4989,7 +4989,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59473.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "95423",
@@ -5001,7 +5001,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95423.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59353",
@@ -5013,7 +5013,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/59353.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71165",
@@ -5037,7 +5037,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42275.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42235",
@@ -5049,7 +5049,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42235.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42190",
@@ -5061,7 +5061,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42190.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69502",
@@ -5073,7 +5073,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69502.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "43495",
@@ -5085,7 +5085,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/43495.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "59410",
@@ -5109,7 +5109,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/60589.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "69284",
@@ -5121,7 +5121,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/69284.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "42113",
@@ -5133,7 +5133,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42113.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "63487",
@@ -5145,7 +5145,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/63487.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "65049",
@@ -5157,7 +5157,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/65049.png?v=20261113",
-    "catalogoNovo": true
+    "catalogoNovo": false
   },
   {
     "id": "71068",
