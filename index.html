@@ -930,7 +930,7 @@ main,section,.faixa{background-color:transparent}
 <script src="config.js?v=credit-1"></script>
 <script src="checkout.js?v=message-2"></script>
 <!-- as peças do catálogo -->
-<script src="produtos.js?v=new-exclusivo-20261207"></script>
+<script src="produtos.js?v=vitrines-20261207-2"></script>
 <script src="relogios.js?v=restaurado-20261114-1"></script>
 <script src="product-photos.js?v=marfim-20261114"></script>
 <script src="catalog-sections.js?v=categories-4"></script>
@@ -1012,7 +1012,7 @@ const cardMiniHTML = p => `
 
 const favs = new Set();
 const render = (sel, lista) => { const target=$(sel); if(target)target.innerHTML=lista.map(p => cardHTML(p)).join(""); };
-render("#rail-desired", ["68287","71496","69233","69279","59786","42250"].map(byId));
+render("#rail-desired", ["69401","69507","65073","69234","69248","60612"].map(byId));
 render("#rail-brincos", PRODUTOS.filter(p => p.cat === "Brincos").slice(0, 12));
 // Marque vitrine: "para-eles" em produtos.js para adicionar peças a esta seleção.
 const pecasParaEles = PRODUTOS.filter(p => p.vitrine === "para-eles");
