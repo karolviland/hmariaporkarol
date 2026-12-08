@@ -6926,7 +6926,7 @@ const PRODUTOS = [
 ];
 
 // Mantém a quantidade de peças da vitrine Novidades da Home.
-const NOVIDADES_IDS = ["69432","43749","42109","69282","61320","63491"];
+const NOVIDADES_IDS = ["69432","69282","43749","63491","42109","63072"];
 
 /* Círculos de categoria do topo — "capa" é o código da peça usada como foto */
 const CATEGORIAS = [
