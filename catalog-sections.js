@@ -23,7 +23,7 @@ const CatalogSections = (() => {
  function belongs(p,section){
   if(section==='para-eles')return p.secao==='para-eles'||p.vitrine==='para-eles'||p.publico==='para-eles';
   if(section==='relogios')return category(p)==='Relógios';
-  if(section==='prata')return p.mat==='Prata 925';
+  if(section==='prata')return p.mat==='Prata 925'&&!belongs(p,'para-eles');
   return sectionFor(p)===section;
  }
  function options(section,products){

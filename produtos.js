@@ -419,10 +419,12 @@ const PRODUTOS = [
     "preco": 256.8,
     "de": 0,
     "tag": "",
-    "vitrine": "",
+    "vitrine": "para-eles",
     "nome": "Corrente veneziana 60cm",
     "imagem": "assets/produtos/ivory/95118.png?v=ivory-54",
-    "catalogoNovo": false
+    "catalogoNovo": false,
+    "publico": "para-eles",
+    "secao": "para-eles"
   },
   {
     "id": "71416",
@@ -4907,9 +4909,11 @@ const PRODUTOS = [
     "mat": "Prata 925",
     "de": 0,
     "tag": "",
-    "vitrine": "",
+    "vitrine": "para-eles",
     "imagem": "assets/produtos/catalogo-0712/95124.jpg?v=20261207",
-    "catalogoNovo": true
+    "catalogoNovo": true,
+    "publico": "para-eles",
+    "secao": "para-eles"
   },
   {
     "id": "69401",
@@ -5123,9 +5127,11 @@ const PRODUTOS = [
     "mat": "Prata 925",
     "de": 0,
     "tag": "",
-    "vitrine": "",
+    "vitrine": "para-eles",
     "imagem": "assets/produtos/catalogo-0712/59004.jpg?v=20261207",
-    "catalogoNovo": true
+    "catalogoNovo": true,
+    "publico": "para-eles",
+    "secao": "para-eles"
   },
   {
     "id": "69214",
