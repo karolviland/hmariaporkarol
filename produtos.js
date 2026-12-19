@@ -459,7 +459,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Conjunto pérola com coração cristal",
-    "imagem": "assets/produtos/conjuntos-final-1912/59014.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-enviados-1912/59014.png?v=enviadas-20261219",
     "catalogoNovo": false
   },
   {
@@ -3218,7 +3218,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/conjuntos-final-1912/61069.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-enviados-1912/61069.png?v=enviadas-20261219",
     "catalogoNovo": false
   },
   {
@@ -3542,7 +3542,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/conjuntos-final-1912/61067.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-enviados-1912/61067.png?v=enviadas-20261219",
     "catalogoNovo": false
   },
   {
@@ -3950,7 +3950,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/conjuntos-final-1912/63042.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-enviados-1912/63042.png?v=enviadas-20261219",
     "catalogoNovo": false
   },
   {
@@ -4454,7 +4454,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/conjuntos-final-1912/44056.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-enviados-1912/44056.png?v=enviadas-20261219",
     "catalogoNovo": false
   },
   {
