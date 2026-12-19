@@ -459,7 +459,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Conjunto pérola com coração cristal",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/59014.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-cor-1912/59014.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -650,7 +650,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/46023.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-cor-1912/46023.png?v=20261219",
     "nome": "Conjunto coração com pedra lilás",
     "catalogoNovo": false
   },
@@ -810,7 +810,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/63043.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-cor-1912/63043.png?v=20261219",
     "nome": "Conjunto medalha trabalhada",
     "catalogoNovo": false
   },
@@ -923,7 +923,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/61087.png?v=20261219",
+    "imagem": "assets/produtos/conjuntos-cor-1912/61087.png?v=20261219",
     "nome": "Conjunto triângulo com cristal",
     "catalogoNovo": false
   },
@@ -1307,7 +1307,7 @@ const PRODUTOS = [
     "cat": "Conjuntos",
     "mat": "Folheado a Ouro",
     "preco": 396.8,
-    "imagem": "assets/produtos/catalogo-1610/44119.png?v=1610",
+    "imagem": "assets/produtos/conjuntos-cor-1912/44119.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -1478,7 +1478,7 @@ const PRODUTOS = [
     "cat": "Conjuntos",
     "mat": "Folheado a Ouro",
     "preco": 258.4,
-    "imagem": "assets/produtos/catalogo-1610/70059.png?v=1610",
+    "imagem": "assets/produtos/conjuntos-cor-1912/70059.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -1660,7 +1660,7 @@ const PRODUTOS = [
     "cat": "Conjuntos",
     "mat": "Folheado a Ouro",
     "preco": 219.2,
-    "imagem": "assets/produtos/catalogo-1610/61091.png?v=1610",
+    "imagem": "assets/produtos/conjuntos-cor-1912/61091.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2492,7 +2492,7 @@ const PRODUTOS = [
     "cat": "Conjuntos",
     "mat": "Folheado a Ouro",
     "preco": 228.8,
-    "imagem": "assets/produtos/catalogo-1610/70044.png?v=1610",
+    "imagem": "assets/produtos/conjuntos-cor-1912/70044.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2949,7 +2949,7 @@ const PRODUTOS = [
     "cat": "Conjuntos",
     "mat": "Folheado a Ouro",
     "preco": 264.8,
-    "imagem": "assets/produtos/catalogo-1610/61093.png?v=1610",
+    "imagem": "assets/produtos/conjuntos-cor-1912/61093.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -3218,7 +3218,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61069.png?v=20261113",
+    "imagem": "assets/produtos/conjuntos-cor-1912/61069.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3542,7 +3542,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61067.png?v=20261113",
+    "imagem": "assets/produtos/conjuntos-cor-1912/61067.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3950,7 +3950,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/63042.png?v=20261113",
+    "imagem": "assets/produtos/conjuntos-cor-1912/63042.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4454,7 +4454,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/44056.png?v=original-20261114",
+    "imagem": "assets/produtos/conjuntos-cor-1912/44056.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4948,7 +4948,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/61084.jpg?v=20261207",
+    "imagem": "assets/produtos/conjuntos-cor-1912/61084.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6176,7 +6176,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/68003.jpg?v=20261207",
+    "imagem": "assets/produtos/conjuntos-cor-1912/68003.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6368,7 +6368,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/65004.jpg?v=20261207",
+    "imagem": "assets/produtos/conjuntos-cor-1912/65004.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6416,7 +6416,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/65016.jpg?v=20261207",
+    "imagem": "assets/produtos/conjuntos-cor-1912/65016.png?v=20261219",
     "catalogoNovo": true
   },
   {
