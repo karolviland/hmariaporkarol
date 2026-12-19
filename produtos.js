@@ -41,18 +41,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "43117",
-    "nome": "Gargantilha Linha Letras Cravejado com Zircônias",
-    "preco": 196.8,
-    "cat": "Colares",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/43117.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
     "id": "95403",
     "nome": "Gargantilha Linha Letras Cravejado com Zircônias Prata 925",
     "preco": 169.6,
@@ -86,30 +74,6 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "favoritas",
     "imagem": "assets/produtos/pg-1710/71219.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "43135",
-    "nome": "Gargantilha Linha Letras Cravejada com Zircônias 50cm",
-    "preco": 367.2,
-    "cat": "Colares",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/43135.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "60652",
-    "nome": "Gargantilha Linha Letras com a Letra e Coração Liso",
-    "preco": 127.2,
-    "cat": "Colares",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/60652.png?v=pg-1710",
     "catalogoNovo": false
   },
   {
@@ -194,18 +158,6 @@ const PRODUTOS = [
     "vitrine": "destaques",
     "nome": "Anel fino minimalista com dobra",
     "imagem": "assets/produtos/aneis-retocados-1912/43194.png?v=20261219",
-    "catalogoNovo": false
-  },
-  {
-    "id": "49008",
-    "cat": "Colares",
-    "mat": "Folheado a ouro 18k",
-    "preco": 94.4,
-    "de": 0,
-    "tag": "",
-    "vitrine": "destaques",
-    "nome": "Colar pingente menina",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/49008.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -410,18 +362,6 @@ const PRODUTOS = [
     "vitrine": "",
     "nome": "Brinco ponto de luz em zircônia negra",
     "imagem": "assets/produtos/ivory/89561.png?v=ivory-54",
-    "catalogoNovo": false
-  },
-  {
-    "id": "43129",
-    "cat": "Colares",
-    "mat": "Folheado a ouro 18k",
-    "preco": 196.8,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "nome": "Colar letra cravejada com corrente veneziana",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/43129.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -1106,17 +1046,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "97698",
-    "cat": "Colares",
-    "mat": "Folheado a ouro 18k",
-    "preco": 199.2,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "nome": "Colar mandala com baguetes",
-    "catalogoNovo": false
-  },
-  {
     "id": "61087",
     "cat": "Conjuntos",
     "mat": "Folheado a ouro 18k",
@@ -1276,18 +1205,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "46097",
-    "cat": "Colares",
-    "mat": "Folheado a ouro 18k",
-    "preco": 209.6,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/46097.png?v=20261219",
-    "nome": "Colar mamãe com menino e menina",
-    "catalogoNovo": false
-  },
-  {
     "id": "59156",
     "cat": "Pingentes",
     "mat": "Folheado a ouro 18k",
@@ -1410,17 +1327,6 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Berloque signo de Áries",
-    "catalogoNovo": false
-  },
-  {
-    "id": "49009",
-    "cat": "Colares",
-    "mat": "Folheado a ouro 18k",
-    "preco": 94.4,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "nome": "Colar pingente menino",
     "catalogoNovo": false
   },
   {
@@ -2113,19 +2019,6 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "id": "43136",
-    "nome": "Gargantilha Folheado a Ouro",
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "preco": 367.2,
-    "imagem": "assets/produtos/catalogo-1610/43136.png?v=1610",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
     "id": "43590",
     "nome": "Brinco Folheado a Ouro",
     "cat": "Brincos",
@@ -2288,19 +2181,6 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 169.6,
     "imagem": "assets/produtos/catalogo-1610/69196.png?v=1610",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "id": "61906",
-    "nome": "Gargantilha Folheado a Ouro",
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "preco": 177.6,
-    "imagem": "assets/produtos/catalogo-1610/61906.png?v=1610",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2880,19 +2760,6 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "id": "59352",
-    "nome": "Gargantilha Folheado a Ouro",
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "preco": 187.2,
-    "imagem": "assets/produtos/catalogo-1610/59352.png?v=1610",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
     "id": "59136",
     "nome": "Anel Prata 925",
     "cat": "Anéis",
@@ -3148,32 +3015,6 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 424.8,
     "imagem": "assets/produtos/aneis-retocados-1912/44475.png?v=20261219",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "id": "60506",
-    "nome": "Gargantilha Folheado a Ouro",
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "preco": 279.2,
-    "imagem": "assets/produtos/catalogo-1610/60506.png?v=1610",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "id": "59314",
-    "nome": "Gargantilha Folheado a Ouro",
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "preco": 219.2,
-    "imagem": "assets/produtos/catalogo-1610/59314.png?v=1610",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -3812,18 +3653,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "59347",
-    "nome": "Gargantilha Folheado a Ouro",
-    "preco": 167.2,
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/59347.png?v=20261113",
-    "catalogoNovo": false
-  },
-  {
     "id": "71485",
     "nome": "Brinco Prata 925",
     "preco": 189.6,
@@ -3990,18 +3819,6 @@ const PRODUTOS = [
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/42099.png?v=20261113",
     "catalogoNovo": true
-  },
-  {
-    "id": "69255",
-    "nome": "Gargantilha Folheado a Ouro",
-    "preco": 209.6,
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/69255.png?v=20261113",
-    "catalogoNovo": false
   },
   {
     "id": "60250",
@@ -4856,18 +4673,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "60649",
-    "nome": "Gargantilha Folheado a Ouro",
-    "preco": 127.2,
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/60649.png?v=20261113",
-    "catalogoNovo": false
-  },
-  {
     "id": "71164",
     "nome": "Pulseira Prata 925",
     "preco": 303.2,
@@ -4952,18 +4757,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "59349",
-    "nome": "Gargantilha Folheado a Ouro",
-    "preco": 179.2,
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/59349.png?v=20261113",
-    "catalogoNovo": false
-  },
-  {
     "id": "59473",
     "nome": "Brinco Folheado a Ouro",
     "preco": 135.2,
@@ -4985,18 +4778,6 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "imagem": "assets/produtos/catalogo-1311/95423.png?v=20261113",
-    "catalogoNovo": false
-  },
-  {
-    "id": "59353",
-    "nome": "Gargantilha Folheado a Ouro",
-    "preco": 187.2,
-    "cat": "Colares",
-    "mat": "Folheado a Ouro",
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/59353.png?v=20261113",
     "catalogoNovo": false
   },
   {
