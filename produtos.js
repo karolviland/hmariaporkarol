@@ -3861,7 +3861,7 @@ const PRODUTOS = [
     "id": "71172",
     "nome": "Pulseira Berloqueira 19cm Prata 925",
     "preco": 629.6,
-    "cat": "Pulseiras",
+    "cat": "Berloques",
     "mat": "Prata 925",
     "de": 0,
     "tag": "",
@@ -5453,9 +5453,11 @@ const PRODUTOS = [
     "mat": "Prata 925",
     "de": 0,
     "tag": "",
-    "vitrine": "",
+    "vitrine": "para-eles",
     "imagem": "assets/produtos/catalogo-0712/95148.jpg?v=20261207",
-    "catalogoNovo": true
+    "catalogoNovo": true,
+    "publico": "para-eles",
+    "secao": "para-eles"
   },
   {
     "id": "59632",
