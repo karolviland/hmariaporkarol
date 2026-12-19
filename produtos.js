@@ -181,7 +181,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Anel solitário chatón cristal",
-    "imagem": "assets/produtos/ivory/68198.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/68198.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -193,7 +193,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Anel fino minimalista com dobra",
-    "imagem": "assets/produtos/ivory/43194.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/43194.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -205,7 +205,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Colar pingente menina",
-    "imagem": "assets/produtos/ivory/49008.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/49008.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -217,7 +217,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Anel croissant canelado",
-    "imagem": "assets/produtos/ivory/63468.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/63468.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -229,7 +229,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Colar de corações lisos",
-    "imagem": "assets/produtos/ivory/59246.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/59246.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -241,7 +241,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Colar ponto de luz 45cm",
-    "imagem": "assets/produtos/ivory/43209.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/43209.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -265,7 +265,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Colar nó com gota de cristal",
-    "imagem": "assets/produtos/ivory/61917.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/61917.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -277,7 +277,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "destaques",
     "nome": "Anel largo entrelaçado com pavê",
-    "imagem": "assets/produtos/ivory/44240.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/44240.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -337,7 +337,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "favoritas",
     "nome": "Gargantilha riviera de pedras coloridas",
-    "imagem": "assets/produtos/ivory/61729.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/61729.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -421,7 +421,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Colar letra cravejada com corrente veneziana",
-    "imagem": "assets/produtos/ivory/43129.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/43129.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -457,7 +457,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Colar coração triplo cravejado",
-    "imagem": "assets/produtos/ivory/63091.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/63091.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -481,7 +481,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Anel pastilha redonda cravejada",
-    "imagem": "assets/produtos/ivory/65066.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/65066.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -517,7 +517,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Anel coração cravejado em zircônias",
-    "imagem": "assets/produtos/ivory/43183.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/43183.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -541,7 +541,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Colar mãe com árvore da vida",
-    "imagem": "assets/produtos/catalogo-1610/59321.png?v=1610",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/59321.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -565,7 +565,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Colar elos com corações",
-    "imagem": "assets/produtos/ivory/59439.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/59439.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -649,7 +649,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Conjunto pérola com coração cristal",
-    "imagem": "assets/produtos/ivory/59014.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/59014.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -687,7 +687,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Colar pingente borboleta",
-    "imagem": "assets/produtos/ivory/46093.png?v=ivory-54",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/46093.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -758,7 +758,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Anel coração cravejado com aro trabalhado",
-    "imagem": "assets/produtos/ivory/45474.png?v=ivory-54",
+    "imagem": "assets/produtos/aneis-retocados-1912/45474.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -840,6 +840,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/46023.png?v=20261219",
     "nome": "Conjunto coração com pedra lilás",
     "catalogoNovo": false
   },
@@ -862,6 +863,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/60440.png?v=20261219",
     "nome": "Colar flor margarida com pérola",
     "catalogoNovo": false
   },
@@ -940,6 +942,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/61189.png?v=20261219",
     "nome": "Anel quadrado liso",
     "catalogoNovo": false
   },
@@ -997,6 +1000,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/63043.png?v=20261219",
     "nome": "Conjunto medalha trabalhada",
     "catalogoNovo": false
   },
@@ -1008,6 +1012,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/60625.png?v=20261219",
     "nome": "Colar amor com cruz e árvore da vida",
     "catalogoNovo": false
   },
@@ -1052,6 +1057,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/61573.png?v=20261219",
     "nome": "Colar relicário coração",
     "catalogoNovo": false
   },
@@ -1118,6 +1124,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/61087.png?v=20261219",
     "nome": "Conjunto triângulo com cristal",
     "catalogoNovo": false
   },
@@ -1164,6 +1171,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/69187.png?v=20261219",
     "nome": "Anel coração duplo vazado cravejado",
     "catalogoNovo": false
   },
@@ -1208,6 +1216,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/44578.png?v=20261219",
     "nome": "Anel meia aliança com rosetas cravejadas",
     "catalogoNovo": false
   },
@@ -1274,6 +1283,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/89147.png?v=20261219",
     "nome": "Anel filhos com berloques menino e menina",
     "catalogoNovo": false
   },
@@ -1285,6 +1295,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/44831.png?v=20261219",
     "nome": "Colar chuveirinho com zircônias",
     "catalogoNovo": false
   },
@@ -1296,6 +1307,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/46097.png?v=20261219",
     "nome": "Colar mamãe com menino e menina",
     "catalogoNovo": false
   },
@@ -1329,6 +1341,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/68242.png?v=20261219",
     "nome": "Anel solitário quadrado princesa",
     "catalogoNovo": false
   },
@@ -1340,6 +1353,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/61280.png?v=20261219",
     "nome": "Anel trançado infinito",
     "catalogoNovo": false
   },
@@ -1373,6 +1387,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/colares-conjuntos-retocados-1912/65036.png?v=20261219",
     "nome": "Colar Nossa Senhora Aparecida cravejado",
     "catalogoNovo": false
   },
@@ -1406,6 +1421,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/89123.png?v=20261219",
     "nome": "Anel largo três fileiras cravejadas",
     "catalogoNovo": false
   },
@@ -1439,6 +1455,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/aneis-retocados-1912/61274.png?v=20261219",
     "nome": "Anel círculo com ponto de luz",
     "catalogoNovo": false
   },
@@ -1484,7 +1501,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 178.4,
-    "imagem": "assets/produtos/catalogo-1610/47132.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/47132.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -1551,7 +1568,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 169.6,
-    "imagem": "assets/produtos/catalogo-1610/68307.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/68307.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -1590,7 +1607,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 224.8,
-    "imagem": "assets/produtos/catalogo-1610/69291.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/69291.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -1603,7 +1620,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 209.6,
-    "imagem": "assets/produtos/catalogo-1610/45495.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/45495.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -1943,7 +1960,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 288.8,
-    "imagem": "assets/produtos/catalogo-1610/44916.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/44916.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2424,7 +2441,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 429.6,
-    "imagem": "assets/produtos/catalogo-1610/68039.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/68039.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2554,7 +2571,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 115.2,
-    "imagem": "assets/produtos/catalogo-1610/61340.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/61340.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2671,7 +2688,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 203.2,
-    "imagem": "assets/produtos/catalogo-1610/43315.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/43315.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2775,7 +2792,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 115.2,
-    "imagem": "assets/produtos/catalogo-1610/69261.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/69261.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2944,7 +2961,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 152.8,
-    "imagem": "assets/produtos/catalogo-1610/43304.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/43304.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2970,7 +2987,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 99.2,
-    "imagem": "assets/produtos/catalogo-1610/68243.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/68243.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -2983,7 +3000,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 87.2,
-    "imagem": "assets/produtos/catalogo-1610/65056.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/65056.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -3074,7 +3091,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 144.8,
-    "imagem": "assets/produtos/catalogo-1610/63409.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/63409.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -3167,7 +3184,7 @@ const PRODUTOS = [
     "cat": "Anéis",
     "mat": "Folheado a Ouro",
     "preco": 424.8,
-    "imagem": "assets/produtos/catalogo-1610/44475.png?v=1610",
+    "imagem": "assets/produtos/aneis-retocados-1912/44475.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
@@ -3432,7 +3449,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/44701.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/44701.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3444,7 +3461,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/69279.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/69279.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3612,7 +3629,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61251.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/61251.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3660,7 +3677,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/65050.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/65050.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3744,7 +3761,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61299.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/61299.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3948,7 +3965,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61273.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/61273.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -3984,7 +4001,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43300.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/43300.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4176,7 +4193,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61353.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/61353.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4188,7 +4205,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/61309.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/61309.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4236,7 +4253,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43317.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/43317.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4320,7 +4337,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/68204.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/68204.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4344,7 +4361,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43299.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/43299.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4512,7 +4529,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/44970.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/44970.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4680,7 +4697,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/65063.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/65063.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4812,7 +4829,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43191.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/43191.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -5124,7 +5141,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/69284.png?v=20261113",
+    "imagem": "assets/produtos/aneis-retocados-1912/69284.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -5736,7 +5753,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/47094.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/47094.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -5856,7 +5873,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/61320.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/61320.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -5904,7 +5921,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/61156.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/61156.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -5976,7 +5993,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43132.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/43132.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6180,7 +6197,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/65037.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/65037.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6228,7 +6245,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/68083.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/68083.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6336,7 +6353,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/45486.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/45486.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6468,7 +6485,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43134.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/43134.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6924,7 +6941,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/65088.jpg?v=20261207",
+    "imagem": "assets/produtos/aneis-retocados-1912/65088.png?v=20261219",
     "catalogoNovo": true
   }
 ];
