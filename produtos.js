@@ -636,6 +636,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/retocadas-1912/43662.png?v=20261219",
     "nome": "Brinco argola de elos cravejados",
     "catalogoNovo": false
   },
@@ -698,7 +699,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Brinco gota vazada com coração cristal",
-    "imagem": "assets/produtos/ivory/63204.png?v=ivory-54",
+    "imagem": "assets/produtos/retocadas-1912/63204.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -733,7 +734,7 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Brinco laço com pérola e coração cristal",
-    "imagem": "assets/produtos/ivory/43633.png?v=ivory-54",
+    "imagem": "assets/produtos/retocadas-1912/43633.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -872,6 +873,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/retocadas-1912/68203.png?v=20261219",
     "nome": "Brinco franjas cravejadas de festa",
     "catalogoNovo": false
   },
@@ -960,6 +962,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/retocadas-1912/44967.png?v=20261219",
     "nome": "Brinco argola com cruz cravejada",
     "catalogoNovo": false
   },
@@ -982,6 +985,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
+    "imagem": "assets/produtos/retocadas-1912/47175.png?v=20261219",
     "nome": "Brinco ear cuff de folhas cravejadas",
     "catalogoNovo": false
   },
@@ -4028,7 +4032,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/60250.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/60250.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4220,7 +4224,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43589.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/43589.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4256,7 +4260,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/63307.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/63307.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4376,7 +4380,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43240.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/43240.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4472,7 +4476,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43441.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/43441.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4652,7 +4656,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/44125.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/44125.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -4832,7 +4836,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/59330.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/59330.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -5084,7 +5088,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-1311/43495.png?v=20261113",
+    "imagem": "assets/produtos/retocadas-1912/43495.png?v=20261219",
     "catalogoNovo": false
   },
   {
@@ -5552,7 +5556,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/59679.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/59679.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -5936,7 +5940,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43666.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/43666.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -5996,7 +6000,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/46498.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/46498.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6032,7 +6036,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/59673.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/59673.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6080,7 +6084,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43071.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/43071.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6092,7 +6096,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/49067.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/49067.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6428,7 +6432,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/68160.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/68160.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6452,7 +6456,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/59818.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/59818.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6476,7 +6480,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43098.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/43098.png?v=20261219",
     "catalogoNovo": true
   },
   {
@@ -6560,7 +6564,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43746.jpg?v=20261207",
+    "imagem": "assets/produtos/retocadas-1912/43746.png?v=20261219",
     "catalogoNovo": true
   },
   {
