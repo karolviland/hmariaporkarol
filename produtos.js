@@ -5204,7 +5204,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "",
-    "imagem": "assets/produtos/catalogo-0712/43061.jpg?v=20261207",
+    "imagem": "assets/produtos/catalogo-0712/43061-retocada-20261219.png?v=20261219",
     "catalogoNovo": true
   },
   {
