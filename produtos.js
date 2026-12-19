@@ -1164,18 +1164,6 @@ const PRODUTOS = [
     "catalogoNovo": false
   },
   {
-    "id": "69187",
-    "cat": "Anéis",
-    "mat": "Folheado a ouro 18k",
-    "preco": 126.4,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/aneis-retocados-1912/69187.png?v=20261219",
-    "nome": "Anel coração duplo vazado cravejado",
-    "catalogoNovo": false
-  },
-  {
     "id": "59270",
     "cat": "Colares",
     "mat": "Folheado a ouro 18k",
@@ -1273,18 +1261,6 @@ const PRODUTOS = [
     "tag": "",
     "vitrine": "",
     "nome": "Brinco coração em zircônia negra",
-    "catalogoNovo": false
-  },
-  {
-    "id": "89147",
-    "cat": "Anéis",
-    "mat": "Folheado a ouro 18k",
-    "preco": 81.6,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "imagem": "assets/produtos/aneis-retocados-1912/89147.png?v=20261219",
-    "nome": "Anel filhos com berloques menino e menina",
     "catalogoNovo": false
   },
   {
@@ -3079,19 +3055,6 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 219.2,
     "imagem": "assets/produtos/catalogo-1610/69251.png?v=1610",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "id": "63409",
-    "nome": "Anel Folheado a Ouro",
-    "cat": "Anéis",
-    "mat": "Folheado a Ouro",
-    "preco": 144.8,
-    "imagem": "assets/produtos/aneis-retocados-1912/63409.png?v=20261219",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
