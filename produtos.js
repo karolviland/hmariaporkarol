@@ -17,114 +17,6 @@
 
 const PRODUTOS = [
   {
-    "id": "61414",
-    "nome": "Pingente Linha Letras Plaquinha",
-    "preco": 79.2,
-    "cat": "Pingentes",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/61414.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "71171",
-    "nome": "Gargantilha Linha Letras Prata 925 com Pendente de Letra",
-    "preco": 167.2,
-    "cat": "Colares",
-    "mat": "Prata 925",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/71171.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "95403",
-    "nome": "Gargantilha Linha Letras Cravejado com Zircônias Prata 925",
-    "preco": 169.6,
-    "cat": "Colares",
-    "mat": "Prata 925",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/95403.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "95908",
-    "nome": "Pingente Linha Letras em Formato de Coração Prata 925",
-    "preco": 57.6,
-    "cat": "Pingentes",
-    "mat": "Prata 925",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/95908.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "71219",
-    "nome": "Pingente Linha Letras Prata 925",
-    "preco": 106.4,
-    "cat": "Pingentes",
-    "mat": "Prata 925",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/71219.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "63027",
-    "nome": "Pingente Linha Letras com Pendente",
-    "preco": 45.6,
-    "cat": "Pingentes",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/63027.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "70110",
-    "nome": "Pingente Linha Letras PN Ágata Preta",
-    "preco": 99.2,
-    "cat": "Pingentes",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/70110.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "44216",
-    "nome": "Pingente Linha Letras Medalha",
-    "preco": 149.6,
-    "cat": "Pingentes",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/44216.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
-    "id": "61447",
-    "nome": "Pingente Linha Letras Cravejado de Zircônias",
-    "preco": 49.6,
-    "cat": "Pingentes",
-    "mat": "Semijoia",
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "imagem": "assets/produtos/pg-1710/61447.png?v=pg-1710",
-    "catalogoNovo": false
-  },
-  {
     "id": "59842",
     "cat": "Brincos",
     "mat": "Folheado a ouro 18k",
@@ -290,18 +182,6 @@ const PRODUTOS = [
     "vitrine": "favoritas",
     "nome": "Gargantilha riviera de pedras coloridas",
     "imagem": "assets/produtos/colares-conjuntos-retocados-1912/61729.png?v=20261219",
-    "catalogoNovo": false
-  },
-  {
-    "id": "71221",
-    "cat": "Pingentes",
-    "mat": "Prata 925",
-    "preco": 106.4,
-    "de": 0,
-    "tag": "",
-    "vitrine": "favoritas",
-    "nome": "Pingente letra cravejada",
-    "imagem": "assets/produtos/ivory/71221.png?v=ivory-54",
     "catalogoNovo": false
   },
   {
@@ -542,18 +422,6 @@ const PRODUTOS = [
     "vitrine": "",
     "nome": "Corrente veneziana 60cm",
     "imagem": "assets/produtos/ivory/95118.png?v=ivory-54",
-    "catalogoNovo": false
-  },
-  {
-    "id": "95296",
-    "cat": "Colares",
-    "mat": "Prata 925",
-    "preco": 149.6,
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "nome": "Colar menino com zircônia negra",
-    "imagem": "assets/produtos/ivory/95296.png?v=ivory-54",
     "catalogoNovo": false
   },
   {
@@ -2688,19 +2556,6 @@ const PRODUTOS = [
     "mat": "Folheado a Ouro",
     "preco": 197.6,
     "imagem": "assets/produtos/catalogo-1610/97660.png?v=1610",
-    "catalogoNovo": false,
-    "adicionadoCatalogo1610": true
-  },
-  {
-    "de": 0,
-    "tag": "",
-    "vitrine": "",
-    "id": "71486",
-    "nome": "Brinco Prata 925",
-    "cat": "Brincos",
-    "mat": "Prata 925",
-    "preco": 156.8,
-    "imagem": "assets/produtos/catalogo-1610/71486.png?v=1610",
     "catalogoNovo": false,
     "adicionadoCatalogo1610": true
   },
