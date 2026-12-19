@@ -5128,7 +5128,7 @@ const PRODUTOS = [
     "de": 0,
     "tag": "",
     "vitrine": "para-eles",
-    "imagem": "assets/produtos/catalogo-0712/59004.jpg?v=20261207",
+    "imagem": "assets/produtos/catalogo-0712/59004-fundo-marfim-20261219.png?v=20261219",
     "catalogoNovo": true,
     "publico": "para-eles",
     "secao": "para-eles"
